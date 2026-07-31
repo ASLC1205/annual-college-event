@@ -1,0 +1,53 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}    
+.loose{
+    color: red;
+}
+.white{
+    position: relative;
+
+}
+.badge{
+    position: absolute;
+    background-color: orange;
+    color: white;
+    top: 10px;
+    left: 10px;
+    font-size: 30px;
+}
+
+
+.heart{
+    position: absolute;
+    color: red;
+    top: 10px;
+    right: 10px;
+    font-size: 25px;
+    font-weight: 20px;
+}
+.cart{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+.cart i{
+    margin-right:60px;
+    font-size: 30px;
+}
+
+
+
+.cart icon{
+    font-size: 30px;
+    color: black;
+    cursor: pointer;
+    
+}
+.white{
+    position: relative;
+}
+

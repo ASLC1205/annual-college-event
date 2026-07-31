@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap');
 
 /* ==========================================
@@ -1147,3 +1148,104 @@ footer {
     justify-content: center;
   }
 }
+=======
+.heading{
+    text-align: center;
+    color: white;
+    background-color:dimgrey;
+}
+.button{
+    text-align: center;
+}
+.mob{
+    color: black;
+}
+.rate{
+    color: green;
+}
+.per{
+    color: red;
+}
+.sam{
+    color: green;
+}
+.off{
+    color: red;
+}
+.out{
+    color: gray;
+}
+.bold{
+   
+    color: black;
+}
+.lap{
+    color: black;
+}
+.mac{
+    color: green;
+}
+.dis{
+    color: red;
+}
+.bol{
+    color: black;
+}
+.del{
+    color: green;
+}
+.disc{
+    color: red;
+}
+.of{
+    color: grey;
+}
+.acc{
+    color: black;
+}
+.ear{
+    color: green;
+}
+.buds{
+    color: red;
+}
+.game{
+    color: green;
+}
+.mou{
+    color: red;
+}
+.key{
+    color: green;
+}
+.deal{
+    color: black;
+}
+.mob{
+    color: green;
+}
+.flash{
+    color: red;
+}
+.bo{
+    color: black;
+}
+.cle{
+    color: green;
+}
+.lot{
+    color: red;
+}
+.green{
+    background-color: green;
+    color:black;
+}
+.phone{
+    color: grey;
+
+}
+.mob{
+    color: black;
+}
+
+>>>>>>> d227e58f69bd73d984f89be1bfafc73f720420ec
